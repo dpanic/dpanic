@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="panorama-dark.svg">
-    <img src="panorama-light.svg" alt="Dušan Panić, below a pen drawing of a forest, mountains and a radio mast" width="600">
+    <source media="(prefers-color-scheme: dark)" srcset="lake-dark.svg">
+    <img src="lake-light.svg" alt="Dušan Panić, below a pen drawing of a forest and a radio mast mirrored in a lake" width="600">
   </picture>
 </p>
 
