@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="bridge-dark.svg">
-    <img src="bridge-light.svg" alt="Dušan Panić, under a pen drawing of the Ada Bridge in Belgrade" width="600">
+    <source media="(prefers-color-scheme: dark)" srcset="panorama-dark.svg">
+    <img src="panorama-light.svg" alt="Dušan Panić, below a pen drawing of a forest, mountains and a radio mast" width="600">
   </picture>
 </p>
 
