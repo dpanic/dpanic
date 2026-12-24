@@ -2,7 +2,7 @@ Software architect with a background as a senior security engineer. I build appl
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="skyline-dark.svg">
-  <img src="skyline-light.svg" alt="My GitHub contributions in the last year" width="846">
+  <img src="skyline-light.svg" alt="My GitHub contributions in the last year" width="480">
 </picture>
 
 ### Projects

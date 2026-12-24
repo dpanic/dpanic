@@ -161,7 +161,7 @@ func draw(weeks []week, t theme) string {
 		}
 	}
 	_, bottom := project(float64(len(weeks)), 7)
-	top, height := top-margin, bottom-top+24
+	top, height := top-margin, bottom-top+30
 
 	var b strings.Builder
 	fmt.Fprintf(&b, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 %.0f %d %.0f" width="%d" height="%.0f" role="img" aria-label="Contributions in the last year">`+"\n",
@@ -194,8 +194,8 @@ func draw(weeks []week, t theme) string {
 		}
 		if m := first.Format("Jan"); m != month && first.Day() <= 7 && i < len(weeks)-2 {
 			x, y := project(float64(i), 7)
-			fmt.Fprintf(&b, `<text x="%.1f" y="%.1f" fill="%s" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12">%s</text>`+"\n",
-				x, y+16, t.label, m)
+			fmt.Fprintf(&b, `<text x="%.1f" y="%.1f" fill="%s" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="20">%s</text>`+"\n",
+				x-8, y+22, t.label, m)
 			month = m
 		}
 	}
