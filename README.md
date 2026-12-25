@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="lake-dark.svg">
-    <img src="lake-light.svg" alt="Pen drawing of a forest and a radio mast mirrored in a lake" width="600">
+    <img src="lake-light.svg" alt="Pen drawing of a forest and a radio mast mirrored in a lake" width="100%">
   </picture>
 </p>
 
